@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <Version>2.1.2</Version>
+    <GameDir>C:\Program Files (x86)\Steam\steamapps\common\PEAK</GameDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(GameDir)\BepInEx\core\BepInEx.dll" Private="false" />
+    <Reference Include="$(GameDir)\PEAK_Data\Managed\UnityEngine*.dll" Private="false" />
+    <Reference Include="$(GameDir)\PEAK_Data\Managed\Unity.TextMeshPro.dll" Private="false" />
+    <Reference Include="$(GameDir)\PEAK_Data\Managed\Photon*.dll" Private="false" />
+    <Reference Include="$(GameDir)\PEAK_Data\Managed\com.rlabrecque.steamworks.net.dll" Private="false" />
+  </ItemGroup>
+</Project>
