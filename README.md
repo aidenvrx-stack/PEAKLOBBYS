@@ -23,3 +23,8 @@ Everyone needs this mod to see the lobby list.
 
 ## Chat
 Press / in a lobby, type and press Enter. Messages show at the top right for 20 seconds and are read aloud (Windows). Turn speech off in the Style tab. Only players with this mod see the chat.
+
+
+
+
+-from The peak trio: This is open sourced for anyone to make there own OR make there own project -Peaker
